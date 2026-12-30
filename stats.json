@@ -1,0 +1,48 @@
+{
+ "repo": "79000-water-supply-apis-for-agents-by-agentpopulation",
+ "title": "Water supply API endpoints",
+ "kind": "topic",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 79242,
+ "unique_urls": 79242,
+ "services": 7972,
+ "formats": {
+  "json": 77596,
+  "xml": 456,
+  "csv": 204,
+  "geojson": 986
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 30832,
+  "Government & Open Data": 30090,
+  "Hydrology & Oceans": 4953,
+  "Transport & Mobility": 3978,
+  "Environment": 3694,
+  "Weather & Climate": 1821,
+  "Hazards": 1265,
+  "Energy": 710,
+  "Health": 503,
+  "Statistics & Economy": 436,
+  "Science": 352,
+  "Maritime": 320,
+  "Finance": 159,
+  "Aviation": 129
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows whose title contains one of these words: `water, hydrant, hydrants, watermain, valves`; rows of organisations tagged `coursework-org` and rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/Water_supply_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 79242
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
